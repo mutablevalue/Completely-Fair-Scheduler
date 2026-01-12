@@ -1,0 +1,3 @@
+Create Job Struct
+Create Red Black Tree interface
+Create Completely Fair Scheduler implementing the job and red black tree interface
